@@ -1,3 +1,4 @@
-# Contexto e Diagrama de Caso de Uso
+# Especificação de Caso de Uso
 
-[TG2.xlsx](https://github.com/gstofanello/HGMP/files/10958860/TG2.xlsx)
+
+[TG2 (3).xlsx](https://github.com/gstofanello/HGMP/files/10991531/TG2.3.xlsx)
