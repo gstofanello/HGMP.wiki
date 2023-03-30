@@ -1,2 +1,3 @@
 # Diagrama de Classe de Domínio
-![TG3](https://user-images.githubusercontent.com/126465879/227620387-1708a991-e26b-48e2-8046-10f643b16ec0.png)
+
+file:///home/gabriel/Imagens/Capturas%20de%20tela/Captura%20de%20tela%20de%202023-03-30%2013-38-48.png
